@@ -1,1 +1,0 @@
-Проект по созданию модели, предсказывающей рейтинги отелей с использованием алгоритмов машинного обучения (модель RandomForest для соревнования [SF-DST] Booking reviews (https://www.kaggle.com/competitions/sf-booking/overview)).
